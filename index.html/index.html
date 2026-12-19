@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nirva Spa & Wellness | Premium Spa in Mumbai</title>
+<meta name="claude:search" content="Demo website for a premium day spa in Mumbai called Nirva Spa & Wellness. Browse massage and facial prices in rupees, then book online in four steps with a UPI advance or pay on arrival; the invoice goes to WhatsApp. Dark forest green and cream, glass cards, soft motion. Also known as a spa booking landing page or wellness salon template.">
+<meta name="theme-color" content="#0e1510">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>tailwind.config={theme:{extend:{colors:{ink:'#0e1510',moss:'#1b281f',sage:'#a9b58f',cream:'#f4efe6',gold:'#dcc58d'},fontFamily:{sans:['Outfit','system-ui','sans-serif'],serif:['Cormorant Garamond','Georgia','serif']}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{background:#0e1510;scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:#0e1510;color:#f4efe6;font-family:Outfit,system-ui,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased;padding-bottom:68px}
+@media(min-width:768px){body{padding-bottom:0}}
+.disp{font-weight:200;letter-spacing:-.035em;line-height:.95}
+.ser{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500}
+.glass{background:rgba(244,239,230,.1);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(244,239,230,.16)}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:56px;padding:0 1.75rem;border-radius:999px;font-weight:500;transition:transform .2s}
+.btn:active{transform:scale(.97)}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.5) 50%,transparent 65%);transform:translateX(-120%);animation:shine 5s infinite;pointer-events:none}
+.gold{background:linear-gradient(135deg,#efdcaa,#cdb072);color:#1a2318}
+.opt{min-height:52px;border-radius:18px;border:1px solid rgba(244,239,230,.18);padding:.7rem 1rem;transition:.2s;background:rgba(244,239,230,.05)}
+.opt.on{background:#dcc58d;color:#1a2318;border-color:#dcc58d}
+.opt:disabled{opacity:.3;text-decoration:line-through}
+.inp{width:100%;min-height:56px;border-radius:18px;background:rgba(244,239,230,.08);border:1px solid rgba(244,239,230,.18);padding:0 1.1rem;color:#f4efe6;font-size:16px;outline:0}
+.inp:focus{border-color:#dcc58d}.inp::placeholder{color:rgba(244,239,230,.45)}
+:focus-visible{outline:2px solid #dcc58d;outline-offset:2px}
+.fb{bottom:calc(env(safe-area-inset-bottom,0px) + 20px);transition:bottom .3s}
+.cw{bottom:calc(env(safe-area-inset-bottom,0px) + 84px)}@media(max-width:767px){body.bar .fb{bottom:calc(env(safe-area-inset-bottom,0px) + 76px)}body.bar .cw{bottom:calc(env(safe-area-inset-bottom,0px) + 140px)}}
+@media(min-width:768px){.fb{bottom:24px}.cw{bottom:96px}}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@keyframes shine{0%,60%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+@keyframes kb{to{transform:scale(1.15)}}
+@keyframes fl{50%{transform:translateY(-8px)}}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes pu{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}100%{box-shadow:0 0 0 12px rgba(37,211,102,0)}}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.96)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style></head>
+<body id="top">
+
+<header class="fixed top-0 inset-x-0 z-40 px-4 pt-[calc(env(safe-area-inset-top,0px)+12px)]">
+ <div class="glass bg-ink/70 mx-auto max-w-5xl rounded-full flex items-center justify-between pl-4 pr-2 h-14">
+  <a href="#top" class="flex items-center gap-2"><i data-i="lotus" class="w-7 h-7 text-gold"></i><span class="font-light text-[15px] tracking-wide" data-short>Nirva Spa</span></a>
+  <nav class="hidden md:flex gap-8 text-sm text-cream/80"><a href="#menu">Treatments</a><a href="#why">Why online</a><a href="#trust">Trust</a><a href="#visit">Visit</a></nav>
+  <a href="#booking" class="btn gold !min-h-10 !px-5 text-sm">Book</a>
+ </div>
+</header>
+
+<section class="relative min-h-[100svh] flex flex-col justify-end overflow-hidden">
+ <img data-img="hero" alt="Guest enjoying a candlelit massage" class="absolute inset-0 w-full h-full object-cover object-[40%_30%]" style="animation:kb 24s ease-in-out infinite alternate">
+ <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/60 to-ink/10"></div>
+ <div class="absolute inset-0 bg-gradient-to-r from-ink/70 to-transparent"></div>
+ <div class="glass hidden md:flex absolute right-4 top-[6.5rem] z-10 rounded-2xl px-4 py-3 items-center gap-3" style="animation:fl 5s ease-in-out infinite"><i data-i="star" class="w-5 h-5 text-gold"></i><div class="leading-tight"><b class="font-medium">4.9/5</b><div class="text-[11px] text-cream/70">120+ Mumbai clients</div></div></div>
+ <div class="glass hidden md:flex absolute right-4 top-[11rem] z-10 rounded-2xl px-4 py-3 items-center gap-3 text-sm" style="animation:fl 6s ease-in-out 1s infinite"><span class="w-2.5 h-2.5 rounded-full bg-[#25D366]" style="animation:pu 2s infinite"></span>Next free slot<br>Today, 4:30 PM</div>
+ <div class="relative z-10 px-6 pt-28 pb-32 md:pb-24 max-w-5xl mx-auto w-full">
+  <h1 class="disp text-[2.9rem] sm:text-7xl md:text-8xl rv">Pure<br>Relaxation<br><span class="text-sage">in the Heart</span><br><span class="ser italic text-gold">of Mumbai.</span></h1>
+  <p class="mt-6 text-lg font-light text-cream/85 max-w-sm rv">Book your therapy online in 30 seconds. No phone calls needed.</p>
+  <div class="mt-8 flex flex-col sm:flex-row gap-3 rv"><a href="#booking" class="btn gold">Book Appointment Now <i data-i="arrow" class="w-5 h-5"></i></a><a href="#menu" class="btn glass">See treatments &amp; prices</a></div>
+  <div class="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-xs text-cream/75 rv"><span class="flex items-center gap-2 md:hidden"><i data-i="star" class="w-4 h-4 text-gold"></i>4.9/5 from 120+ clients</span><span class="flex items-center gap-2"><i data-i="shield" class="w-4 h-4 text-gold"></i>Certified therapists</span><span class="flex items-center gap-2"><i data-i="spark" class="w-4 h-4 text-gold"></i>Hospital-grade hygiene</span><span class="flex items-center gap-2"><i data-i="lock" class="w-4 h-4 text-gold"></i>Private rooms</span></div>
+ </div>
+</section>
+
+<div class="bg-moss border-y border-cream/10 py-5 overflow-hidden"><div id="mq" class="flex w-max gap-10 whitespace-nowrap text-2xl font-extralight text-cream/70" style="animation:mq 34s linear infinite"></div></div>
+
+<section id="menu" class="bg-[#f3eee4] text-ink py-20 px-5">
+ <div class="max-w-6xl mx-auto">
+  <h2 class="disp text-[3rem] md:text-7xl rv"><span class="text-[#b3bd9b]">Signature</span><br>Treatments</h2>
+  <p class="mt-4 text-ink/60 max-w-sm rv">Clear prices, no surprises. Tap a treatment to book it in seconds.</p>
+  <div id="cards" class="mt-10 grid gap-5 md:grid-cols-3"></div>
+  <div class="mt-8 flex justify-center"><div class="inline-flex items-center gap-3 rounded-full bg-ink text-cream px-5 py-3 text-sm"><i data-i="leaf" class="w-5 h-5 text-gold"></i>Includes complimentary herbal tea and foot soak.</div></div>
+ </div>
+</section>
+
+<section id="why" class="bg-ink py-20 px-5 relative overflow-hidden">
+ <div class="absolute -right-24 top-10 w-72 h-72 rounded-full bg-olive/30 blur-3xl" style="background:#4a5a35;opacity:.35"></div>
+ <div class="relative max-w-5xl mx-auto">
+  <h2 class="disp text-5xl md:text-7xl rv">Why <span class="text-sage">book</span><br>online?</h2>
+  <div id="whyg" class="mt-10 grid md:grid-cols-3 gap-4"></div>
+ </div>
+</section>
+
+<section id="trust" class="bg-[#f3eee4] text-ink py-20 px-5 overflow-hidden">
+ <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+  <div class="relative rv">
+   <h2 class="disp text-[2.9rem] md:text-6xl"><span class="text-[#b3bd9b]">Skilled</span><br>Therapists,<br><span class="text-[#b3bd9b]">spotless</span> rooms</h2>
+   <div class="relative mt-8 mx-auto w-[78%] rotate-[-3deg]">
+    <img data-img="head" alt="Therapist giving a head massage" class="w-full aspect-[4/5] object-cover rounded-[40px_40px_40px_10px] shadow-2xl shadow-ink/30">
+    <div class="glass absolute left-3 bottom-3 right-3 rounded-2xl p-3 text-cream text-sm bg-ink/50">Certified therapist<small class="block text-cream/70">Male &amp; female options</small></div>
+    <div class="absolute -left-8 -top-6 w-28 h-28 rounded-full bg-white grid place-items-center text-center shadow-xl rotate-[3deg]"><div><div class="text-3xl font-light">98%</div><div class="text-[10px] leading-tight text-ink/60 px-2">guests rebook<br>(demo figure)</div></div></div>
+   </div>
+  </div>
+  <div class="space-y-3">
+   <div class="rv flex gap-4 items-start bg-white rounded-3xl p-5"><i data-i="shield" class="w-7 h-7 text-[#5b6b3f]"></i><div><b class="font-medium">Certified Therapists</b><p class="text-sm text-ink/60">Male &amp; female options available.</p></div></div>
+   <div class="rv flex gap-4 items-start bg-white rounded-3xl p-5"><i data-i="spark" class="w-7 h-7 text-[#5b6b3f]"></i><div><b class="font-medium">Hospital-grade hygiene</b><p class="text-sm text-ink/60">Fresh linen and sanitised tools for every guest.</p></div></div>
+   <div class="rv flex gap-4 items-start bg-white rounded-3xl p-5"><i data-i="lock" class="w-7 h-7 text-[#5b6b3f]"></i><div><b class="font-medium">Private, soundproof rooms</b><p class="text-sm text-ink/60">Your own quiet room for the whole session.</p></div></div>
+   <div class="rv rounded-3xl bg-ink text-cream p-6 mt-4">
+    <div class="flex items-center gap-3"><span class="grid place-items-center w-10 h-10 rounded-full bg-white font-semibold text-[#4285f4]">G</span><div><div class="flex text-gold" id="stars"></div><div class="text-sm">4.9/5 from 120+ Mumbai clients</div></div></div>
+    <div id="rv" class="mt-5 min-h-[96px] transition-opacity duration-500"></div>
+    <p class="text-[11px] text-cream/40 mt-3">Sample ratings and reviews for demo only.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="booking" class="relative py-20 px-4 overflow-hidden">
+ <img data-img="aroma" alt="" class="absolute inset-0 w-full h-full object-cover scale-110 blur-sm">
+ <div class="absolute inset-0 bg-ink/75"></div>
+ <div class="relative max-w-xl mx-auto">
+  <div class="text-center mb-8 rv"><h2 class="disp text-5xl">Book in <span class="text-sage">30</span> seconds</h2><p class="mt-3 text-cream/70">Pick a treatment, choose a time, done.</p></div>
+  <div class="glass rounded-[32px] p-5 md:p-8 bg-ink/40">
+   <div id="prog" class="flex gap-2 mb-6"></div>
+   <div id="stage"></div>
+  </div>
+ </div>
+</section>
+
+<section id="visit" class="bg-moss py-20 px-5">
+ <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-5">
+  <a id="map" target="_blank" rel="noopener" class="relative rounded-[32px] overflow-hidden min-h-[320px] block rv">
+   <svg viewBox="0 0 400 320" preserveAspectRatio="xMidYMid slice" class="absolute inset-0 w-full h-full"><rect width="400" height="320" fill="#d9dfcb"/><path d="M0 250c60-30 120 10 200-20s130-60 200-30v120H0z" fill="#b7cfd2"/><rect x="30" y="30" width="110" height="70" rx="14" fill="#c3d1a8"/><rect x="250" y="190" width="90" height="50" rx="12" fill="#c3d1a8"/><g stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round"><path d="M-10 120L410 90"/><path d="M180-10L220 330"/><path d="M-10 200L300 170"/></g><g stroke="#fff" stroke-width="4"><path d="M100 0v330M320 0v300"/></g></svg>
+   <div class="absolute left-[54%] top-[40%] -translate-x-1/2"><span class="absolute inset-0 rounded-full bg-gold/60 animate-ping"></span><span class="relative grid place-items-center w-12 h-12 rounded-full bg-ink text-gold border-2 border-gold"><i data-i="lotus" class="w-7 h-7"></i></span></div>
+   <span class="absolute left-3 bottom-3 glass bg-ink/70 rounded-full px-4 py-2 text-xs">Google Maps embed goes here. Tap to open.</span>
+  </a>
+  <div class="glass rounded-[32px] p-7 rv">
+   <h2 class="disp text-4xl">Visit <span class="text-sage" data-short>Nirva Spa</span></h2>
+   <p class="mt-5 flex gap-3"><i data-i="pin" class="w-5 h-5 text-gold mt-1"></i><span id="addr"></span></p>
+   <p class="mt-3 text-cream/70 pl-8 text-sm">Landmark: Near Linking Road (replace with the real landmark).<br>Easy parking available right outside.</p>
+   <p class="mt-4 pl-8 text-sm text-cream/70">Open daily, 10:00 AM to 9:30 PM</p>
+   <div class="mt-5 pl-8 flex items-center gap-2 text-sm"><span class="flex text-gold" id="stars2"></span>4.9 (128 Google reviews, demo)</div>
+   <div class="mt-7 grid gap-3"><a id="dir" target="_blank" rel="noopener" class="btn gold">Get directions</a><a data-wa target="_blank" rel="noopener" class="btn glass">Chat on WhatsApp</a></div>
+  </div>
+ </div>
+</section>
+
+<footer class="bg-ink py-10 px-5 text-center text-sm text-cream/50"><i data-i="lotus" class="w-8 h-8 text-gold mx-auto"></i><p class="mt-3"><span data-brand>Nirva Spa &amp; Wellness</span>, Mumbai</p><p class="mt-1 text-xs">Demo website. Address, ratings and reviews are samples.</p></footer>
+
+<a data-wa target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="fb fixed right-4 z-50 w-12 h-12 md:w-16 md:h-16 rounded-full bg-[#25D366] text-white grid place-items-center shadow-xl" style="animation:pu 2.5s infinite"><i data-i="wa" class="w-6 h-6 md:w-8 md:h-8"></i></a>
+<button id="aib" aria-label="Ask AI" class="fb fixed left-4 z-50 h-12 w-12 md:h-14 md:w-auto md:px-5 rounded-full glass bg-moss/90 flex items-center justify-center gap-2 text-sm"><i data-i="spark" class="w-5 h-5 text-gold"></i><span class="hidden md:inline">Ask AI</span><span class="absolute top-0.5 right-0.5 w-2.5 h-2.5 rounded-full bg-[#25D366]"></span></button>
+<div id="chat" class="cw hidden fixed z-50 left-4 right-4 sm:right-auto sm:w-[360px] rounded-[28px] overflow-hidden bg-[#16221a] border border-cream/15 shadow-2xl" style="animation:pop .35s ease">
+ <div class="flex items-center justify-between px-5 py-4 bg-moss"><div class="flex items-center gap-3"><span class="grid place-items-center w-9 h-9 rounded-full gold"><i data-i="lotus" class="w-5 h-5"></i></span><div class="leading-tight"><b class="font-medium text-sm"><span data-short>Nirva Spa</span> AI</b><div class="text-[11px] text-sage">Online, replies instantly</div></div></div><button id="cx" aria-label="Close chat" class="w-10 h-10 text-xl">×</button></div>
+ <div id="msgs" class="p-4 space-y-3 max-h-[42vh] overflow-y-auto text-sm"></div>
+ <div id="qr" class="px-4 pb-4 flex flex-wrap gap-2"></div>
+</div>
+<div id="bar" class="md:hidden fixed bottom-0 inset-x-0 z-40 glass bg-ink/90 px-4 pt-2 pb-[calc(env(safe-area-inset-bottom,0px)+8px)] flex items-center gap-4 translate-y-full transition-transform duration-300"><div class="leading-none"><div class="text-[10px] text-sage">From</div><div class="text-lg font-light">₹800</div></div><a href="#booking" class="btn gold flex-1 !min-h-12">Book Now</a></div>
+<div id="toast" class="fixed top-24 left-1/2 -translate-x-1/2 z-[60] opacity-0 transition glass bg-ink/90 rounded-full px-5 py-3 text-sm pointer-events-none text-center w-max max-w-[90vw]"></div>
+
+<script>
+const CFG={name:'Nirva Spa & Wellness',short:'Nirva Spa',wa:'918879039454',adv:200,addr:'Shop 12, Palm Court, 14th Road, Bandra West, Mumbai 400050 (demo address)'};
+const IMG={hero:'data:image/jpeg;base64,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
